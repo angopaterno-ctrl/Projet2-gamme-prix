@@ -1,0 +1,86 @@
+{
+  "meilleur_modele": "Random Forest",
+  "seuils": {
+    "s1": 479.01,
+    "s2": 1127.41
+  },
+  "gammes": [
+    "Entrée de gamme",
+    "Milieu de gamme",
+    "Haut de gamme"
+  ],
+  "features": [
+    "ram_go",
+    "stockage_go",
+    "ecran_pouces",
+    "nb_avis",
+    "note_etoiles",
+    "longueur_description",
+    "categorie",
+    "marque",
+    "famille_cpu",
+    "type_stockage"
+  ],
+  "categories_disponibles": [
+    "Laptops",
+    "Phones",
+    "Tablets"
+  ],
+  "marques_disponibles": [
+    "Acer",
+    "Apple",
+    "Aspire",
+    "Asus",
+    "Dell",
+    "Galaxy",
+    "HP",
+    "Iconia",
+    "Ideatab",
+    "Inspiron",
+    "Ipad",
+    "Iphone",
+    "LG",
+    "Lenovo",
+    "MSI",
+    "Memo",
+    "Nokia",
+    "Packard",
+    "Pavilion",
+    "Probook",
+    "Sony",
+    "Thinkpad",
+    "Toshiba",
+    "Ubuntu"
+  ],
+  "cpus_disponibles": [
+    "AMD",
+    "Celeron/Pentium/Atom",
+    "Core i3",
+    "Core i5",
+    "Core i7",
+    "Non spécifié",
+    "Processeur Mobile"
+  ],
+  "stockages_disponibles": [
+    "HDD",
+    "Non spécifié",
+    "SSD"
+  ],
+  "effectifs_bruts_par_categorie": {
+    "Laptops": 117,
+    "Tablets": 21,
+    "Phones": 9
+  },
+  "scores_test": [
+    {
+      "Modèle": "Random Forest",
+      "Test Accuracy": 0.9,
+      "Test F1-macro": 0.8201
+    },
+    {
+      "Modèle": "Logistic Regression",
+      "Test Accuracy": 0.7,
+      "Test F1-macro": 0.5487
+    }
+  ]
+}
