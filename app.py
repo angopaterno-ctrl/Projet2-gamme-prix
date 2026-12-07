@@ -5,7 +5,8 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import streamlit as st
-
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nettoyage.nettoyage import nettoyer_donnees
 
 
